@@ -1,0 +1,87 @@
+========================================================
+GOOGLE PLAY STORE LISTING – MATTEMORRO (NORSK)
+========================================================
+
+APP-NAVN (maks 30 tegn):
+MatteMorro – Matte for barn
+[27 tegn ✓]
+
+KORT BESKRIVELSE (maks 80 tegn):
+Morsom mattetrening for 1.–7. trinn – uten reklame og helt offline!
+[66 tegn ✓]
+
+LANG BESKRIVELSE (maks 4000 tegn):
+---
+MatteMorro er en morsom og trygg matteapp for barn på 1.–7. trinn, bygget etter
+den norske læreplanen LK20. Appen inneholder ingen reklame, ingen kjøp i appen
+og er helt offline – slik at barna kan fokusere på læringen uten distraksjoner.
+
+9 SPILLMODUSER:
+
+📚 Klassisk – 10 oppgaver i eget tempo med hint når du sitter fast
+✖️ Gangetabell – Mestre én tabell av gangen og lås opp neste nivå
+⚡ Lynrunde – 20 oppgaver på 60 sekunder for rask hjernetrening
+❤️ Overlevelse – 3 liv, tiltagende vanskelighetsgrad – hvor langt klarer du deg?
+⏱️ Nedtelling – 10 sekunder per oppgave, hold nervene i sjakk!
+🎯 Feiltrening – Øv spesifikt på oppgavene du gjentatte ganger gjør feil
+⚔️ 2-spiller duell – Utfordre søsken eller foreldre på samme nettbrett
+🌟 Dagsutfordring – Ny oppgave hver dag, felles for alle profiler på enheten
+📖 Pensum – Gå gjennom mattepensum trinn for trinn, basert på LK20
+
+TILPASSET VANSKELIGHETSGRAD:
+Appen justerer automatisk vanskelighetsgraden basert på barnets nøyaktighet
+og svartid – slik at oppgavene alltid er passe utfordrende, verken for lette
+eller for vanskelige.
+
+OPPTIL 7 PROFILER:
+Søsken eller hele klassen kan ha sin egen profil på samme enhet. Poeng,
+fremgang og vanskelighetsgrad holdes separat for hver bruker.
+
+HELT TRYGT FOR BARN:
+• Ingen reklame
+• Ingen kjøp i appen
+• Ingen internettilkobling
+• Ingen personopplysninger sendes ut av enheten
+• Ingen tredjepartsbiblioteker (ingen Firebase, ingen Google Analytics)
+• Personvernerklæring tilgjengelig direkte i appen
+
+DAGLIG PÅMINNELSE:
+Slå på daglig påminnelse kl. 17:00 for å holde mattevanene ved like.
+Varselet er lokalt og sender ingen data til noen server.
+
+Perfekt for:
+- Barn på 1.–7. trinn som vil øve på matte
+- Foreldre som ønsker et reklamefritt og trygt læringsverktøy
+- Lærere som vil anbefale en app basert på LK20-pensum
+
+Last ned MatteMorro og gjør mattetrening til morsom hverdag!
+---
+[Tegn: ~1930 ✓]
+
+========================================================
+KATEGORI:
+Primær:   Education
+Sekundær: Educational / Brain Games
+
+ALDERSGRUPPE:
+PEGI 3 / Everyone (forventes)
+
+INNHOLDSKLASSIFISERING (IARC-svar):
+- Vold: Nei
+- Seksuelt innhold: Nei
+- Sjargong/fornærmende: Nei
+- Kontrollert stoff: Nei
+- Pengespill: Nei
+- Brukergenerert innhold: Nei
+- In-app kjøp: Nei
+
+SØKEORD (bruk i beskrivelsen, ikke eget felt i Play):
+matte, matematikk, barn, skole, læring, gangetabell, LK20, 1. trinn, 2. trinn,
+3. trinn, 4. trinn, 5. trinn, 6. trinn, 7. trinn, reklamefri, offline
+
+========================================================
+KONTAKTINFORMASJON FOR PLAY CONSOLE:
+(Fyll inn din e-post og nettside her)
+E-post: [DIN E-POST]
+Nettside: [URL TIL PRIVACY POLICY – se store/privacy-policy.html]
+========================================================

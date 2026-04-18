@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108">
+
+  <!-- Bakgrunn: gul, avrundede hjørner -->
+  <rect width="108" height="108" rx="22" fill="#FFD600"/>
+
+  <!-- Kalkulator-kropp (hvit) -->
+  <path fill="#FFFFFF"
+    d="M28,24 Q28,20 32,20 L76,20 Q80,20 80,24 L80,84 Q80,88 76,88 L32,88 Q28,88 28,84 Z"/>
+
+  <!-- Skjerm (gul) -->
+  <rect x="34" y="28" width="40" height="18" fill="#FFD600"/>
+
+  <!-- Tall på skjerm (mørk) -->
+  <rect x="60" y="38" width="8" height="4" rx="1" fill="#1A1A1A"/>
+
+  <!-- Knapper rad 1 -->
+  <rect x="34" y="52" width="8" height="8" rx="2" fill="#29B6F6"/>
+  <rect x="46" y="52" width="8" height="8" rx="2" fill="#66BB6A"/>
+  <rect x="58" y="52" width="8" height="8" rx="2" fill="#EF5350"/>
+  <rect x="70" y="52" width="4" height="8" rx="1.5" fill="#AB47BC"/>
+
+  <!-- Knapper rad 2 -->
+  <rect x="34" y="64" width="8" height="8" rx="2" fill="#29B6F6"/>
+  <rect x="46" y="64" width="8" height="8" rx="2" fill="#66BB6A"/>
+  <rect x="58" y="64" width="8" height="8" rx="2" fill="#EF5350"/>
+  <rect x="70" y="64" width="4" height="8" rx="1.5" fill="#AB47BC"/>
+
+  <!-- Knapper rad 3 -->
+  <rect x="34" y="76" width="8" height="8" rx="2" fill="#29B6F6"/>
+  <rect x="46" y="76" width="20" height="8" rx="2" fill="#FF7043"/>
+  <rect x="70" y="76" width="4" height="8" rx="1.5" fill="#AB47BC"/>
+
+</svg>

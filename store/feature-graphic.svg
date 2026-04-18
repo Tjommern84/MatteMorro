@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+  <defs>
+    <!-- Bakgrunns-gradient: lys lilla → gul -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#f3e5f5"/>
+      <stop offset="100%" stop-color="#fff9e6"/>
+    </linearGradient>
+
+    <!-- Dekorativ sirkel bak kalkulator -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#FFD600" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFD600" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Bakgrunn -->
+  <rect width="1024" height="500" fill="url(#bg)"/>
+
+  <!-- Dekorative bobler / mathsymboler (lys, subtile) -->
+  <text x="60"  y="100" font-size="72" fill="#AB47BC" opacity="0.12" font-family="sans-serif" font-weight="900">+</text>
+  <text x="900" y="420" font-size="72" fill="#29B6F6" opacity="0.12" font-family="sans-serif" font-weight="900">×</text>
+  <text x="30"  y="380" font-size="56" fill="#EF5350" opacity="0.10" font-family="sans-serif" font-weight="900">÷</text>
+  <text x="940" y="110" font-size="56" fill="#66BB6A" opacity="0.10" font-family="sans-serif" font-weight="900">−</text>
+  <text x="80"  y="460" font-size="44" fill="#FF7043" opacity="0.10" font-family="sans-serif" font-weight="900">=</text>
+  <text x="870" y="260" font-size="44" fill="#FFD600" opacity="0.20" font-family="sans-serif" font-weight="900">%</text>
+
+  <!-- Glow bak kalkulator -->
+  <ellipse cx="280" cy="250" rx="200" ry="200" fill="url(#glow)"/>
+
+  <!-- ===== KALKULATOR (sentrert venstre, 280×280 px, viewBox 108×108 → scale 2.59) ===== -->
+  <!-- Bakgrunn kalkulator: gul avrundet firkant -->
+  <rect x="140" y="110" width="280" height="280" rx="54" fill="#FFD600"/>
+
+  <!-- skalering: 280/108 ≈ 2.593, offset x=140, y=110 -->
+  <!-- Kalkulator-kropp (hvit): M28,24 Q28,20 32,20 L76,20 Q80,20 80,24 L80,84 Q80,88 76,88 L32,88 Q28,88 28,84 Z -->
+  <!-- Scaled: (x-0)*2.593+140, (y-0)*2.593+110 -->
+  <!-- M: 28→72.6+140=212.6, 24→62.2+110=172.2 ... let me just compute key points -->
+  <!-- x: 28→212.6, 32→223, 76→337, 80→347.4 -->
+  <!-- y: 20→161.9, 24→172.2, 84→327.8, 88→338.2 -->
+  <path fill="#FFFFFF"
+    d="M212.6,172.2 Q212.6,161.9 223,161.9 L337,161.9 Q347.4,161.9 347.4,172.2
+       L347.4,327.8 Q347.4,338.2 337,338.2 L223,338.2 Q212.6,338.2 212.6,327.8 Z"/>
+
+  <!-- Skjerm (gul): x34→228.2, y28→182.6, w40→103.7, h18→46.7 -->
+  <rect x="228.2" y="182.6" width="103.7" height="46.7" fill="#FFD600"/>
+
+  <!-- Skjermtall: x60→295.6, y38→208.5, w8→20.7, h4→10.4 -->
+  <rect x="295.6" y="208.5" width="20.7" height="10.4" rx="2" fill="#1A1A1A"/>
+
+  <!-- rad 1: y52→244.8, h8→20.7 -->
+  <rect x="228.2" y="244.8" width="20.7" height="20.7" rx="4" fill="#29B6F6"/>
+  <rect x="259.3" y="244.8" width="20.7" height="20.7" rx="4" fill="#66BB6A"/>
+  <rect x="290.4" y="244.8" width="20.7" height="20.7" rx="4" fill="#EF5350"/>
+  <rect x="321.5" y="244.8" width="10.4" height="20.7" rx="3" fill="#AB47BC"/>
+
+  <!-- rad 2: y64→275.9 -->
+  <rect x="228.2" y="275.9" width="20.7" height="20.7" rx="4" fill="#29B6F6"/>
+  <rect x="259.3" y="275.9" width="20.7" height="20.7" rx="4" fill="#66BB6A"/>
+  <rect x="290.4" y="275.9" width="20.7" height="20.7" rx="4" fill="#EF5350"/>
+  <rect x="321.5" y="275.9" width="10.4" height="20.7" rx="3" fill="#AB47BC"/>
+
+  <!-- rad 3: y76→307.1 -->
+  <rect x="228.2" y="307.1" width="20.7" height="20.7" rx="4" fill="#29B6F6"/>
+  <rect x="259.3" y="307.1" width="51.8" height="20.7" rx="4" fill="#FF7043"/>
+  <rect x="321.5" y="307.1" width="10.4" height="20.7" rx="3" fill="#AB47BC"/>
+
+  <!-- ===== TEKST HØYRE SIDE ===== -->
+
+  <!-- App-navn -->
+  <text x="590" y="220"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    font-size="80"
+    font-weight="900"
+    fill="#1A1A1A"
+    letter-spacing="-2">MatteMorro</text>
+
+  <!-- Tagline -->
+  <text x="592" y="272"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    font-size="28"
+    font-weight="500"
+    fill="#444444">Morsom mattetrening for 1.–7. trinn</text>
+
+  <!-- Highlights: tre piller -->
+  <!-- Pill 1 -->
+  <rect x="592" y="306" width="180" height="42" rx="21" fill="#66BB6A"/>
+  <text x="682" y="333" text-anchor="middle"
+    font-family="sans-serif" font-size="20" font-weight="700" fill="#fff">Ingen reklame</text>
+
+  <!-- Pill 2 -->
+  <rect x="786" y="306" width="140" height="42" rx="21" fill="#29B6F6"/>
+  <text x="856" y="333" text-anchor="middle"
+    font-family="sans-serif" font-size="20" font-weight="700" fill="#fff">100 % offline</text>
+
+  <!-- Pill 3 -->
+  <rect x="592" y="360" width="160" height="42" rx="21" fill="#AB47BC"/>
+  <text x="672" y="387" text-anchor="middle"
+    font-family="sans-serif" font-size="20" font-weight="700" fill="#fff">9 spillmoduser</text>
+
+  <!-- Pill 4 -->
+  <rect x="766" y="360" width="200" height="42" rx="21" fill="#FF7043"/>
+  <text x="866" y="387" text-anchor="middle"
+    font-family="sans-serif" font-size="20" font-weight="700" fill="#fff">Tilpasset LK20</text>
+
+</svg>

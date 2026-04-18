@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personvernerklæring – MatteMorro</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, #f3e5f5 0%, #fff9e6 100%);
+      min-height: 100vh;
+      color: #1a1a1a;
+      padding: 24px 16px 48px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    header .logo {
+      font-size: 56px;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 900;
+      color: #29b6f6;
+      letter-spacing: -0.5px;
+    }
+
+    header p.subtitle {
+      margin-top: 6px;
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 20px 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .card h2 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card h2 .emoji {
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      font-size: 0.97rem;
+      line-height: 1.65;
+      color: #444;
+    }
+
+    .card ul {
+      margin-top: 8px;
+      padding-left: 20px;
+    }
+
+    .card ul li {
+      font-size: 0.97rem;
+      line-height: 1.65;
+      color: #444;
+      margin-bottom: 4px;
+    }
+
+    .meta {
+      background: #e3f2fd;
+      border-radius: 12px;
+      padding: 14px 20px;
+      font-size: 0.88rem;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.82rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="logo">🧮</span>
+    <h1>MatteMorro</h1>
+    <p class="subtitle">Personvernerklæring</p>
+  </header>
+
+  <main>
+
+    <div class="card">
+      <h2><span class="emoji">🔒</span>MatteMorro samler ingen personopplysninger</h2>
+      <p>
+        MatteMorro er en lokal matteapp for barn. All data — brukernavn, poeng, fremgang og
+        spillhistorikk — lagres utelukkende på din egen enhet. Ingen informasjon sendes til
+        noen server, og ingen data deles med tredjeparter.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">📵</span>Ingen internettilkobling</h2>
+      <p>
+        Appen bruker ikke internett. Det finnes ingen analytikk-SDK-er (f.eks. Firebase,
+        Google Analytics), ingen annonsenettverkstilkoblinger og ingen sporingsverktøy av
+        noe slag. Dette er bevisst valgt for å ivareta barns personvern.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">👶</span>Særlig beskyttelse for barn</h2>
+      <p>
+        Appen er utviklet for barn på 1.–7. trinn. Vi har lagt ekstra vekt på Datatilsynets
+        retningslinjer for tjenester rettet mot barn, og følger prinsippet om at ingen
+        tredjepartssporingsverktøy skal brukes i slike tjenester
+        (jf. Datatilsynet, «Bruk av sporingsverktøy i apper»).
+      </p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">💾</span>Hva lagres lokalt?</h2>
+      <p>Følgende lagres på enheten via Android DataStore:</p>
+      <ul>
+        <li>Brukerprofil (navn, emoji-avatar, klassetrinn)</li>
+        <li>Spillresultater og poengsummer</li>
+        <li>Pensumfremgang per kapittel</li>
+        <li>Vanskelighetsgrad</li>
+        <li>Feil man har gjort (for «Feiltrening»-modus)</li>
+      </ul>
+      <p style="margin-top:10px;">
+        Disse dataene slettes automatisk om du avinstallerer appen, eller manuelt ved å
+        slette brukerprofilen inne i appen.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">🔔</span>Varsler (push-notifikasjoner)</h2>
+      <p>
+        Appen kan sende daglige påminnelser om å løse matteoppgaven for dagen. Dette er
+        en lokal planlagt varsling — ingen data sendes til eksterne servere. Du kan når
+        som helst slå av varsler i telefonens innstillinger.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">⚖️</span>Rettslig grunnlag (GDPR)</h2>
+      <p>
+        Siden appen ikke behandler personopplysninger slik GDPR definerer det (ingen data
+        sendes ut av enheten, ingen identifikasjon av enkeltpersoner på tvers av tjenester),
+        kreves det ikke samtykke etter GDPR artikkel 6 eller artikkel 8 (barn). Appen er
+        utformet med «privacy by design» som grunnprinsipp.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">📬</span>Kontakt</h2>
+      <p>
+        Spørsmål om personvern kan rettes til appens utvikler via Google Play Store-siden
+        for MatteMorro.
+      </p>
+    </div>
+
+    <div class="meta">
+      Sist oppdatert: mars 2026 &nbsp;·&nbsp; Versjon: 1.0
+    </div>
+
+  </main>
+
+  <footer>
+    &copy; 2026 MatteMorro
+  </footer>
+
+</body>
+</html>

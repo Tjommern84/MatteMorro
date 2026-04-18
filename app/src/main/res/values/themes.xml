@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hovedtema brukt etter splash -->
+    <style name="Theme.MatteMorro" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Splash screen: gul bakgrunn + kalkulator-ikon, overgang til hovedtema -->
+    <style name="Theme.MatteMorro.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFD600</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenIconBackgroundColor">#FFD600</item>
+        <item name="postSplashScreenTheme">@style/Theme.MatteMorro</item>
+    </style>
+</resources>
